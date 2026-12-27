@@ -1,3 +1,3 @@
-# Wiggle privacy policy
+# Wiggle: Body Rhythm Game privacy policy
 
-The privacy policy page for the Wiggle rhythm game.
+The privacy policy page for Wiggle: Body Rhythm Game.
